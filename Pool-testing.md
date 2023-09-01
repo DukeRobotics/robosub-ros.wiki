@@ -1,6 +1,18 @@
 # Pool testing
 A collection of frequently used commands during pool tests.
 
+## tmux
+Launch our pool-test setup:
+```bash
+scripts/docker-pool-test.sh
+```
+
+**NOTE**: If the onboard or landside docker container is already running, instead use
+```bash
+scripts/pool-test.sh
+```
+
+
 ## Start Docker onboard:
 ```bash
 docker run -td --privileged --net=host -v /home/robot/robosub-ros:/root/dev/robosub-ros -v /dev:/dev dukerobotics/robosub-ros:onboard
