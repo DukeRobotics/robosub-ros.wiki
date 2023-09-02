@@ -2,7 +2,9 @@
 ### [[Pool testing]]
 
 # Software
-### [[Oogway Layout Overview]]
-# Mechanical
 ### [[Sensor Data Path to sensor_fusion]]
+
+# Mechanical
+### [[Oogway Layout Overview]]
+
 # Electrical
