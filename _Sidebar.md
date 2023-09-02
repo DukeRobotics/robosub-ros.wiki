@@ -1,5 +1,5 @@
 # Software
-[[Oogway Layout Overview]]
+### [[Oogway Layout Overview]]
 # Mechanical
-[[Sensor Data Path to sensor_fusion]]
+### [[Sensor Data Path to sensor_fusion]]
 # Electrical
