@@ -1,7 +1,3 @@
-Hi
-
-
-
 # General
 ### [[Pool testing]]
 
