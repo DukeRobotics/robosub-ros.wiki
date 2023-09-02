@@ -1,3 +1,5 @@
+[IMU Manual](https://www.vectornav.com/docs/default-source/user-manuals/vn-100-user-manual-rev_2-45.pdf?sfvrsn=5049c8ff_8)
+
 The IMU can be communicated with over serial.
 
 All commands end in *XX where XX is a checksum of the command (you can leave this as literally XX to not have a checksum).
