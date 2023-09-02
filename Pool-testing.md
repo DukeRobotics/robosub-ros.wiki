@@ -13,12 +13,13 @@ scripts/pool-test.sh
 ```
 
 
-## Launch onboard container:
+## Launch onboard container
 ```bash
 docker run -td --privileged --net=host -v /home/robot/robosub-ros:/root/dev/robosub-ros -v /dev:/dev dukerobotics/robosub-ros:onboard
 ```
 
-## Launch landside container (**NOTE**: For joystick, landside must be running on the Linux laptop)
+## Launch landside container
+**NOTE**: For joystick, landside must be running on the Linux laptop
 ```bash
 docker run --privileged --net=host -td -p 2201:2201 -v ${PWD}:/root/dev/robosub-ros dukerobotics/robosub-ros:landside
 ```
