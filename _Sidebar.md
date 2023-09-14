@@ -4,8 +4,9 @@
 # Software
 ## GUI
 ### [[Foxglove GUI]]
-### [[Sensor Data Path to sensor_fusion]]
+### [[Foxglove GUI Development]]
 ## Sensors
+### [[Sensor Data Path to sensor_fusion]]
 ### [[IMU Configuration]]
 
 # Mechanical
