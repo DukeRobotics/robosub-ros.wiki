@@ -3,6 +3,10 @@
 Need
 npm install --global yarn
 
+If doesn't work
+npm install yarn
+for every package
+
 ## To run the bridge node, it is recommended to use the provided launch file:
 roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
 
