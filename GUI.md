@@ -4,8 +4,9 @@
 Foxglove
 
 Need
-npm i yarn
 npm i
+sudo npm i yarn
+
 
 To build
 npm run local-install
