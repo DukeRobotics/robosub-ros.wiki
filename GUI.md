@@ -1,12 +1,14 @@
 # GUI
 
 ## Dependencies
-npm
 Foxglove
-yarn
 
 Need
-npm install --global yarn
+npm i yarn
+npm i
+
+To build
+npm run local-install
 
 If doesn't work
 npm install yarn
