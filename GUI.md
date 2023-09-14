@@ -1,6 +1,9 @@
 # GUI
 
-Install npm
+## Dependencies
+npm
+Foxglove
+yarn
 
 Need
 npm install --global yarn
