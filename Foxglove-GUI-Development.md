@@ -1,4 +1,4 @@
-Quick start guide to developing custom extensions for Duke Robotics
+Quick start guide to developing custom extensions for Duke Robotics.
 
 ## Dependencies
 - [entr](http://eradman.com/entrproject/) for automatic builds
