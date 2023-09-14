@@ -1,25 +1,27 @@
 # GUI
 
 ## Dependencies
-Foxglove
+[Foxglove studio](https://foxglove.dev/download)
 
-http://eradman.com/entrproject/
+[entr](http://eradman.com/entrproject/)
 
+## To initialize package
+```bash
+npm i
+sudo npm i yarn
+```
+
+## Build
+
+### Entr script
 ```bash
 while true; do ls src/* | entr -pd npm run local-install; done
 ```
 
-npm i
-
-sudo npm i yarn
-
-
+###
 To build
 npm run local-install
 
-If doesn't work
-npm install yarn
-for every package
 
 ## To run the bridge node, it is recommended to use the provided launch file:
 roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
