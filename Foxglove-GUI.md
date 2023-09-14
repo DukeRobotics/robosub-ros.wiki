@@ -46,7 +46,7 @@ To enable building upon source changes, run
 ```
 ./build.sh
 ```
-Continue to run this script during development. To test, reload Foxglove (⌘R/Ctrl+R).
+Continue to run this script during development. To test, reload Foxglove (⌘R/Ctrl+R). Quit using `q`.
 
 #### Manual build
 If you need to automatically build, run
