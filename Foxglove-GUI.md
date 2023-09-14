@@ -1,4 +1,3 @@
-# Foxglove GUI
 Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform.
 
 ## Install
