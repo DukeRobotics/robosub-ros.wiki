@@ -3,6 +3,8 @@
 ## Dependencies
 Foxglove
 
+http://eradman.com/entrproject/
+
 npm i
 
 sudo npm i yarn
