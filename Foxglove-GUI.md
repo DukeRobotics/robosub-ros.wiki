@@ -12,10 +12,10 @@ to install our custom extensions in your `~/.foxglove-studio/extensions/` direct
 
 3. Launch Foxglove (or restart if already running).
 
-Our custom panels will appear with an ending suffix `[local]`.
+Our custom panels will appear in Foxglove with an ending suffix `[local]`.
 
 ## Onboard connection over Foxglove
-1. In *onboard*, Launch the Foxglove WebSocket bridge node:
+1. On **onboard**, launch the Foxglove WebSocket bridge node:
 ```bash
 roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
 ```
@@ -28,11 +28,11 @@ ws://192.168.1.1:8765   # Robot
 
 ## Development
 ### Dependencies
-- Automatic building: [entr](http://eradman.com/entrproject/)
+- [entr](http://eradman.com/entrproject/) for automatic builds
 - [Node.js (LTS)](https://nodejs.org/en)
 
 ### Setup
-Each custom extension is housed in a separate package in the `foxglove` directory. Use the following steps for each package:
+Each custom extension is housed in a separate package in the `foxglove` directory.
 
 To initialize a package and install all needed dependencies, run:
 ```bash
@@ -42,16 +42,18 @@ npm i yarn
 ```
 
 ### Build
-
 #### Automatic building
 To enable building upon source changes, run
 ```
 ./build.sh
 ```
-Continue to run this script during development. To test, reload Foxglove using "⌘R/CTRL+R".
+Continue to run this script during development. To test, reload Foxglove (⌘R/Ctrl+R).
 
 #### Manual build
+If you need to automatically build, run
+```bash
 npm run local-install
+```
 
 ## Other documentation
 React
