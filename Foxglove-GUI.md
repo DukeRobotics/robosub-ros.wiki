@@ -1,29 +1,44 @@
 # Foxglove GUI
-Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform. We also implement our own custom panels.
+Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform.
 
 ## Install
 1. Ensure you have [Foxglove Studio](https://foxglove.dev/download) installed.
 
-2. In `foxglove`, run
+2. Run
 ```
-./install.sh
+foxglove/install.sh
 ```
-to install our custom extensions in the `~/.foxglove-studio/extensions/` directory.
+to install our custom extensions in your `~/.foxglove-studio/extensions/` directory.
 
 3. Launch Foxglove (or restart if already running).
 
 Our custom panels will appear with an ending suffix `[local]`.
 
-## Development
-
-### Dependencies
-Our GUI platform: [Foxglove studio](https://foxglove.dev/download)
-Automatic building: [entr](http://eradman.com/entrproject/)
-
-### To initialize package
+## Onboard connection over Foxglove
+1. In *onboard*, Launch the Foxglove WebSocket bridge node:
 ```bash
+roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
+```
+
+2. In Foxglove, open a `Foxglove WebSocket` connection using the following URL:
+```
+ws://0.0.0.0:8765       # Local container
+ws://192.168.1.1:8765   # Robot
+```
+
+## Development
+### Dependencies
+- Automatic building: [entr](http://eradman.com/entrproject/)
+- [Node.js (LTS)](https://nodejs.org/en)
+
+### Setup
+Each custom extension is housed in a separate package in the `foxglove` directory. Use the following steps for each package:
+
+To initialize a package and install all needed dependencies, run:
+```bash
+cd PACKAGE_NAME
 npm i
-sudo npm i yarn
+npm i yarn
 ```
 
 ### Build
@@ -37,14 +52,6 @@ Continue to run this script during development. To test, reload Foxglove using "
 
 #### Manual build
 npm run local-install
-
-### Run the bridge node on onboard
-roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
-
-### Open a new connection using Foxglove WebSocket using this URL
-```
-ws://0.0.0.0:8765
-```
 
 ## Other documentation
 React
