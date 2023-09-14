@@ -19,7 +19,7 @@ Our custom panels will appear in Foxglove with an ending suffix `[local]`.
 roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
 ```
 
-2. In Foxglove, open a `Foxglove WebSocket` connection using the following URL:
+2. In Foxglove, open a `Foxglove WebSocket` connection using the appropriate URL:
 ```
 ws://0.0.0.0:8765       # Local container
 ws://192.168.1.1:8765   # Robot
