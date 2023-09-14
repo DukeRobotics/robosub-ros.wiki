@@ -2,6 +2,7 @@
 ### [[Pool testing]]
 
 # Software
+### [[Foxglove GUI]]
 ### [[Sensor Data Path to sensor_fusion]]
 ### [[IMU Configuration]]
 
