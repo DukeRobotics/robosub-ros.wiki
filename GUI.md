@@ -1,5 +1,7 @@
 # GUI
 
+Install npm
+
 Need
 npm install --global yarn
 
