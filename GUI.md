@@ -5,6 +5,10 @@ Foxglove
 
 http://eradman.com/entrproject/
 
+```bash
+while true; do ls src/* | entr -pd npm run local-install; done
+```
+
 npm i
 
 sudo npm i yarn
