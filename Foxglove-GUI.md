@@ -15,7 +15,7 @@ to install our custom extensions in your `~/.foxglove-studio/extensions/` direct
 Our custom panels will appear in Foxglove with an ending suffix `[local]`.
 
 ## Onboard connection over Foxglove
-1. On **onboard**, launch the Foxglove WebSocket bridge node:
+1. On `onboard`, launch the Foxglove WebSocket bridge node:
 ```bash
 roslaunch --screen foxglove_bridge foxglove_bridge.launch port:=8765
 ```
