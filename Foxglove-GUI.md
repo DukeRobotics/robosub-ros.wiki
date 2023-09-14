@@ -41,7 +41,7 @@ npm i yarn
 ```
 
 ### Build
-#### Automatic building
+#### Automatic build
 To enable building upon source changes, run
 ```
 ./build.sh
