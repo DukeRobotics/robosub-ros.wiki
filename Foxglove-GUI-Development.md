@@ -6,6 +6,7 @@ Quick start guide to developing custom extensions for Duke Robotics.
 
 ## Setup
 Each custom extension is housed in a separate package in the `foxglove` directory.
+> **NOTE**: Extensions must end with the `-extension` suffix to be tracked for automatic building.
 
 To initialize a package and install all needed dependencies, run:
 ```bash
