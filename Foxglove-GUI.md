@@ -27,5 +27,7 @@ ws://192.168.1.1:8765   # Robot
 
 ## Layouts
 [Controls GUI](https://studio.foxglove.dev/?openIn=desktop&layoutId=fc90e994-625d-4c6a-a689-646228bd05cb): Control efforts/PID performance, PID constants editing, Thruster speeds, Record bag files
+
 Piloting GUI: Enable/disable controls, keyboard, joystick, robot orientation, desired power, image views for cameras, fire torpedoes
+
 CV-Sonar-Acoustics GUI: Image views with detections, sonar images, raw cv/sonar objects (mini-slam in future), record bag files, acoustics
