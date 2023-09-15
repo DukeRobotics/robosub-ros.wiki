@@ -26,7 +26,7 @@ ws://192.168.1.1:8765   # Robot
 ```
 
 ## Layouts
-[Controls Monitor](https://studio.foxglove.dev/?layoutId=d38210d8-b676-44e1-86a5-6c7cb84c224f&openIn=desktop)
+Controls Monitor: 6 graphs for each control axis (x, y, z, roll, pitch, yaw) plotting setpoint and control effort against time. Used to test responsiveness of robot during PID tuning.
 
 Controls GUI: Control efforts/PID performance, PID constants editing, Thruster speeds, Record bag files
 
