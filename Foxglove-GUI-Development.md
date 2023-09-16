@@ -3,6 +3,7 @@ Quick start guide to developing custom extensions for Duke Robotics.
 ## Dependencies
 - [entr](http://eradman.com/entrproject/) for automatic builds
 - [Node.js (LTS)](https://nodejs.org/en)
+- [Yarn](https://yarnpkg.com/getting-started/install)
 
 ## Setup
 Each custom extension is housed in a separate package in the `foxglove` directory.
@@ -11,8 +12,7 @@ Each custom extension is housed in a separate package in the `foxglove` director
 To initialize a package and install all needed dependencies, run:
 ```bash
 cd PACKAGE_NAME
-npm i
-npm i yarn
+npm ci
 ```
 
 ## Build
