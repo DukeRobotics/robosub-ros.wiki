@@ -3,28 +3,34 @@ Quick start guide to developing custom extensions for Duke Robotics.
 ## Dependencies
 - [entr](http://eradman.com/entrproject/) for automatic builds
 - [Node.js (LTS)](https://nodejs.org/en)
-- [Yarn](https://yarnpkg.com/getting-started/install)
+- [Yarn](https://yarnpkg.com/getting-started/install): Yarn should already be installed once you run `install.sh`.
+
+### For Mac users with Homebrew installed
+You can install all of these using Homebrew:
+```bash
+brew install npm
+brew install entr
+```
 
 ## Setup
 Each custom extension is housed in a separate package in the `foxglove` directory.
-> **NOTE**: Extensions must end with the `-extension` suffix to be tracked for automatic building.
+> **NOTE**: Extensions must end with the `-extension` suffix to be tracked for automatic building. For example, `test-extension`.
 
-To initialize a package and install all needed dependencies, run:
+To initialize a package and install all needed dependencies, if you haven't done so already, in the `foxglove` directory, run
 ```bash
-cd PACKAGE_NAME
-npm ci
+./install.sh
 ```
 
 ## Build
 ### Automatic build
-To enable automatic building upon source changes, run
+To enable automatic building upon source changes, open a new terminal, navigate to `robosub-ros/foxglove`, and run
 ```
 ./build.sh
 ```
-Continue to run this script during development. To test, reload Foxglove (⌘R/Ctrl+R). Quit using `Ctrl+Z`.
+Leave this running in the background during development. It will detect any changes you make to any of the extension source codes, and automatically "build" the extension package again. To test out your changes in real time, reload Foxglove (⌘+R/Ctrl+R). Quit using `Ctrl+Z`.
 
 ## Manual build
-If you need to manually build, run
+If you need to manually build, navigate to the appropriate `-extension` folder, and run
 ```bash
 npm run local-install
 ```
