@@ -33,3 +33,5 @@ Controls GUI: Control efforts/PID performance, PID constants editing, Thruster s
 Piloting GUI: Enable/disable controls, keyboard, joystick, robot orientation, desired power, image views for cameras, fire torpedoes
 
 CV-Sonar-Acoustics GUI: Image views with detections, sonar images, raw cv/sonar objects (mini-slam in future), record bag files, acoustics
+
+System Usage GUI: CPU, RAM, Humidity, Battery voltage
