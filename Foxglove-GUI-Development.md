@@ -17,14 +17,14 @@ npm ci
 
 ## Build
 ### Automatic build
-To enable building upon source changes, run
+To enable automatic building upon source changes, run
 ```
 ./build.sh
 ```
 Continue to run this script during development. To test, reload Foxglove (⌘R/Ctrl+R). Quit using `Ctrl+Z`.
 
 ## Manual build
-If you need to automatically build, run
+If you need to manually build, run
 ```bash
 npm run local-install
 ```
