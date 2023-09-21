@@ -3,9 +3,9 @@ Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualiza
 ## Install
 1. Ensure you have [Foxglove Studio](https://foxglove.dev/download) installed.
 
-2. Run
+2. Navigate to the `foxglove` directory, then run
 ```
-foxglove/install.sh
+./install.sh
 ```
 to install our custom extensions in your `~/.foxglove-studio/extensions/` directory.
 
