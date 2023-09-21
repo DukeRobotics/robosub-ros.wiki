@@ -22,12 +22,18 @@ To initialize a package and install all needed dependencies, if you haven't done
 ```
 
 ## Build
-### Automatic build
+### Automatic build (Single Extension)
 To enable automatic building upon source changes, open a new terminal, navigate to `robosub-ros/foxglove/{name}-extension`, and run
 ```bash
 while true; do ls src/* | entr -pd npm run local-install; done
 ```
 Leave this running in the background during development. It will detect any changes you make to any of the extension source codes, and automatically "build" the extension package again. To test out your changes in real time, reload Foxglove (⌘+R/Ctrl+R). Quit using `Ctrl+Z`.
+
+### Automatic build (All Extensions)
+To enable automatic building upon source changes, open a new terminal, navigate to `robosub-ros/foxglove/`, and run
+```bash
+./build.sh
+```
 
 ## Manual build
 If you need to manually build, navigate to the appropriate `-extension` folder, and run
