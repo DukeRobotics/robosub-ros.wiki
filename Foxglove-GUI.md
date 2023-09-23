@@ -1,15 +1,17 @@
 Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform.
 
-## Install
-1. Ensure you have [Foxglove Studio](https://foxglove.dev/download) installed.
+Dependencies
+- [Node.js (LTS)](https://nodejs.org/en)
+- [Foxglove Studio](https://foxglove.dev/download)
 
-2. Navigate to the `foxglove` directory, then run
+## Install
+1. Navigate to the `foxglove` directory, then run
 ```
 ./install.sh
 ```
 to install our custom extensions in your `~/.foxglove-studio/extensions/` directory.
 
-3. Launch Foxglove (or restart if already running).
+2. Launch Foxglove (or restart if already running).
 
 Our custom panels will appear in Foxglove with an ending suffix `[local]`.
 
