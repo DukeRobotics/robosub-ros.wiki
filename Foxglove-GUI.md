@@ -1,6 +1,6 @@
 Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform.
 
-Dependencies
+## Dependencies
 - [Node.js (LTS)](https://nodejs.org/en)
 - [Foxglove Studio](https://foxglove.dev/download)
 
