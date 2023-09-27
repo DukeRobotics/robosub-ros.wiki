@@ -3,6 +3,7 @@ Quick start guide to developing custom extensions for Duke Robotics.
 ## Dependencies
 - [entr](http://eradman.com/entrproject/) for automatic builds
 - [Node.js (LTS)](https://nodejs.org/en)
+- [Foxglove Studio](https://foxglove.dev/download)
 
 ### For Mac users with Homebrew installed
 You can install all of these using Homebrew:
