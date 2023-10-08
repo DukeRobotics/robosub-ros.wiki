@@ -1,0 +1,2 @@
+Custom extensions are stored in `~/.foxglove-studio/extensions/`
+Custom layouts are stored in `~/Library/Application Support/Foxglove Studio/studio-datastores/layouts-local/` if you are not signed into Foxglove.
