@@ -1,5 +1,3 @@
-Duke Robotics uses [Foxglove](https://foxglove.dev/studio) as its data visualization and controls platform.
-
 ## Layouts
 Controls Monitor: 6 graphs for each control axis (x, y, z, roll, pitch, yaw) plotting setpoint and control effort against time. Used to test responsiveness of robot during PID tuning.
 
